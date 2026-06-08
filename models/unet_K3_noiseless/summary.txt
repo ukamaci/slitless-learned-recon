@@ -1,0 +1,50 @@
+############## Network Parameters ############## 
+Number of starting filters = 64 
+Bilinear Interpolation for Upsampling (if False, use transposed convolution) = True 
+Kernel Size = [(3, 1)] 
+Number of Layers = 4 
+Number of Detectors = 3 
+Noise Model / dbsnr = None / 30 
+Output Channels = all 
+Int Normalization = log_zscore 
+
+############## Optimization Parameters ############## 
+Optimizer = ADAM 
+Loss = MSE 
+Cycle Loss = False 
+Cycle Loss Lam = 1 
+Learning Rate = 0.0002 
+Num Epochs = 200 
+Training Batch Size = 32 
+
+############## Data Parameters ############## 
+Num of Tranining Images = 23036 
+Num of Validation Images = 2880 
+Dataset Path = ../../data/eis_data/datasets/dset_v5/data/ 
+
+############## Train-Oracle Constant Estimates ############## 
+SSIM Train: i:0.011   v:0.008    w:0.025 
+SSIM Val: i:0.011   v:0.008    w:0.023 
+SSIM Test: i:0.010   v:0.009    w:0.028 
+RMSE Train: i:1.0000   v:1.0000    w:1.0000 
+RMSE Val: i:0.9673   v:1.0414    w:1.0261 
+RMSE Test: i:1.0756   v:1.2705    w:1.0109 
+MAE Train: i:0.802   v:0.711    w:0.711 
+MAE Val: i:0.784   v:0.752    w:0.738 
+MAE Test: i:0.860   v:0.872    w:0.720 
+
+############## Results ############## 
+Final Validation Loss: 0.1758304 
+Minimum Validation Loss: 0.1733780 
+Final Training Loss: 0.1029649 
+Minimum Training Loss: 0.1029649 
+
+SSIM Mean+/-Std: i: 0.961+/-0.045   v: 0.631+/-0.124   w: 0.482+/-0.128 
+RMSE Mean+/-Std: i: 49.3766+/-128.3408   v: 1.7208+/-0.8264   w: 1.3543+/-0.5699 
+Bias+/-Std: i: -6.5034+/-135.6264   v: 1.7208+/-0.8264   w: 1.3543+/-0.5699 
+Training Time: 4:47:27 
+
+############## Notes ############## 
+ 
+
+############## Comments ############## 
